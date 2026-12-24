@@ -11,4 +11,9 @@ public class Hellocontroller {
         System.out.println(a);
         return "hello";
     }
+
+    @RequestMapping("/welcome")
+    public String welcome(){
+        return "welcome to uniapp";
+    }
 }
